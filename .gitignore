@@ -1,0 +1,49 @@
+# System Directories and Files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE Files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+api/db.php
+api/db_config.php
+
+# Debug and Test Files (Avoid committing production sensitive info)
+api/check_db.php
+api/debug_db.php
+api/test_*.php
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build Artifacts
+dist/
+dist-ssr/
+build/
+clean_export/
+DEPLOY_TO_HOSTINGER/
+
+# Database dumps
+*.sql
